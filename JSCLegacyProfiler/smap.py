@@ -224,6 +224,8 @@ import json
 import sys
 import bisect
 
+import utils.transport
+import utils.session
 class entry(object):
   def __init__(self, dst_line, dst_col, src, src_line, src_col):
     self.dst_line = dst_line
